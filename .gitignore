@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.tools/
+
+# Secrets & Environment
+.env
+backend/.env
+frontend/.env
+database/.dev_secret_key
+
+# Local database & uploaded resumes
+database/*.db
+database/*.db-wal
+database/*.db-shm
+backend/uploads/
